@@ -1,0 +1,230 @@
+
+.image {
+  background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)),
+  url('./src/back.jpg');
+  background-size: cover;
+  background-position: center;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.text {
+  text-align: center;
+  color: white;
+  max-width: 600px;
+  padding: 20px;
+}
+.show{
+    background-color: green;
+    color: white;
+    border-radius: 20px;
+    padding: 10px;
+    width: 200px;
+}
+.show:hover{
+    background-color:white;
+    color: green;
+}
+.nav {
+    display: grid;
+    grid-template-columns: repeat(4, auto);
+    gap: 30px;
+    background-color: rgb(139, 43, 4);
+    padding: 20px 0;
+    justify-content: center;
+}
+
+.nav ul {
+    display: contents; /* Let grid handle the layout */
+    padding: 0;
+    margin: 0;
+    list-style: none;
+}
+
+.nav li {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 1.1rem;
+    padding: 8px 16px;
+    border-radius: 8px;
+    transition: background 0.2s, color 0.2s;
+}
+
+.nav a:hover {
+    background: white;
+    color: green;
+}
+#menu{
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+
+}
+.card1{
+ background-color: rgb(39, 170, 93);
+ border-radius: 20px;
+ padding: 20px;
+ height: 500px;
+ font-size: 13px;
+ height: 350px;
+ 
+}
+/* .card1:hover{
+  background-color: rgba(62, 73, 14, 0.966);
+ 
+} */
+.card2{ 
+  background-color: rgb(39, 170, 93);
+  border-radius: 20px;
+  padding: 50px;
+  height: 500px;
+  font-size: 13px;
+  height: 350px;
+}
+/* .card2:hover{
+  background-color: rgba(62, 73, 14, 0.966);
+ 
+} */
+.card3{
+  background-color: rgb(39, 170, 93);
+  border-radius: 20px;
+  padding: 50px;
+  height: 500px;
+  font-size: 13px;
+  height: 350px;
+  
+}
+/* .card3:hover{
+  background-color: rgba(62, 73, 14, 0.966);
+ 
+} */
+.card-body1{
+  text-align: center;
+}
+img{
+  height: 100px;
+  width: 100px;
+ 
+}
+.card-title{
+  font-size: 20px;
+  font-weight: bold;
+  color: white;
+  text-align: center;
+}
+
+#menu {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 32px;
+  padding: 40px 0;
+  justify-content: center;
+}
+
+@media (max-width: 992px) {
+  #menu {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 24px;
+    padding: 32px 0;
+  }
+}
+
+@media (max-width: 600px) {
+  #menu {
+    grid-template-columns: 1fr;
+    gap: 16px;
+    padding: 20px 0;
+  }
+  .card1, .card2, .card3 {
+    justify-self: center;
+    min-width: 80vw;
+    padding: 16px 8px 12px 8px;
+  }
+}
+
+.card1, .card2, .card3 {
+  justify-self: center;
+  background: #27aa5d;
+  border-radius: 20px;
+  box-shadow: 0 4px 16px rgba(0,0,0,0.10);
+  padding: 24px 16px 16px 16px;
+  min-height: 530px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  transition: transform 0.18s, box-shadow 0.18s, background 0.18s;
+  font-size: 1rem;
+  color: #fff;
+}
+
+.card1:hover, .card2:hover, .card3:hover {
+  background: #3e490e;
+  transform: translateY(-8px) scale(1.03);
+  box-shadow: 10px 10px 10px rgba(0,0,0,0.16);
+}
+
+.card-title {
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: #fff;
+  text-align: center;
+  margin-bottom: 12px;
+  letter-spacing: 0.5px;
+}
+
+.card-body1, .card-body2, .card-body3 {
+  text-align: center;
+  color: #f3f3f3;
+  font-size: 1rem;
+  line-height: 1.6;
+  margin-bottom: 0;
+}
+
+.card-img-top {
+  height: 100px;
+  width: 100px;
+  object-fit: cover;
+  border-radius: 50%;
+  margin-bottom: 18px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.10);
+  background: #fff;
+}
+
+.card-text {
+  margin-bottom: 16px;
+}
+
+#menu button {
+  background: #fff;
+  color: #27aa5d;
+  border: none;
+  border-radius: 12px;
+  padding: 8px 20px;
+  font-weight: 600;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background 0.18s, color 0.18s;
+}
+
+#menu button:hover {
+  background: #27aa5d;
+  color: #fff;
+  border: 1px solid #fff;
+}
+.card-price {
+  display: block;
+  font-size: 1.1rem;
+  font-weight: bold;
+  color: #ffe066;
+  margin: 8px 0 12px 0;
+  text-align: center;
+  word-break: keep-all;
+}
